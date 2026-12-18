@@ -10,7 +10,8 @@ Plain HTML + CSS. No build step, no framework, no external fonts, scripts or tra
   The Nastaliq file holds only the letters of the Urdu name and the two couplets: if you change
   the Urdu text, re-create it with `pyftsubset NotoNastaliqUrdu-Regular.ttf --text-file=urdu.txt --layout-features="*" --flavor=woff2`.
 - `style.css`: layout, light/dark mode, phone layout (margin notes flow inline below 820px).
-- `cv.pdf`: add your CV here (the links point to it).
+- `files/imbesat-rizvi-cv.pdf`: the CV (linked from the nav and contact line). Replace it with a newer PDF of the same name to update.
+- `images/rizvi-pic.jpeg`: the portrait.
 - `.nojekyll`: tells GitHub Pages to serve the files as they are.
 
 Preview: open `index.html` in a browser.
