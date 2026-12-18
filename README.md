@@ -28,4 +28,4 @@ The watermark words and their positions are in the `<div class="watermark">` blo
 
 ## Visit tracking
 
-`analytics.js` (loaded in the page head) adds Google Analytics 4 with ID `G-H5R79XJ8CF`, the same property and settings as the old site. It runs only on `imbesat-rizvi.github.io`, so local previews are never counted. To change the property, edit `GA_ID` in `analytics.js`; to remove tracking, delete the `<script src="analytics.js">` line from `index.html`.
+`analytics.js` (loaded in the page head) adds Google Analytics 4, with the same property and settings as the old site. It runs only on `imbesat-rizvi.github.io`, so local previews are never counted. To change the property, edit `GA_ID` in `analytics.js`; to remove tracking, delete the `<script src="analytics.js">` line from `index.html`.
