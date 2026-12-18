@@ -1,0 +1,31 @@
+# Personal website (illuminated-manuscript style)
+
+Plain HTML + CSS. No build step, no framework, no external fonts, scripts or trackers.
+
+- `index.html`: all content. Sections are marked with comments.
+  - News: copy an `<li>` inside `<ul class="dated">` (newest first).
+  - Publications: copy a `<div class="entry">` block. Venue and links go in its `marginnote`.
+  - Side notes: `<span class="sn-ref"></span><span class="sidenote">…</span>` (auto-numbered).
+- `fonts/`: ET Book (MIT licence) and a Noto Nastaliq Urdu subset (SIL OFL), licences alongside.
+  The Nastaliq file holds only the letters of the Urdu name and the two couplets: if you change
+  the Urdu text, re-create it with `pyftsubset NotoNastaliqUrdu-Regular.ttf --text-file=urdu.txt --layout-features="*" --flavor=woff2`.
+- `style.css`: layout, light/dark mode, phone layout (margin notes flow inline below 820px).
+- `cv.pdf`: add your CV here (the links point to it).
+- `.nojekyll`: tells GitHub Pages to serve the files as they are.
+
+Preview: open `index.html` in a browser.
+Deploy: replace the contents of the `imbesat-rizvi.github.io` repository with these files and push.
+
+## Background
+The class on `<html>` in `index.html` picks the background:
+- `bg-words`: faint Nastaliq watermark of words for the work
+- `bg-lattice`: faint, widely spaced girih star lattice (current)
+- `bg-both`: both
+
+The watermark words and their positions are in the `<div class="watermark">` block near the top of `index.html`.
+`fonts/urdu-text.txt` lists every Urdu string on the page; the Nastaliq subset must be rebuilt from it
+(with the full NotoNastaliqUrdu-Regular.ttf from github.com/notofonts/nastaliq) whenever Urdu text changes.
+
+## Visit tracking
+
+`analytics.js` (loaded in the page head) adds Google Analytics 4 with ID `G-H5R79XJ8CF`, the same property and settings as the old site. It runs only on `imbesat-rizvi.github.io`, so local previews are never counted. To change the property, edit `GA_ID` in `analytics.js`; to remove tracking, delete the `<script src="analytics.js">` line from `index.html`.
