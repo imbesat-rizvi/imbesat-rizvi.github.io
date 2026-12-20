@@ -7,7 +7,7 @@ Plain HTML + CSS. No build step, no framework, no external fonts, scripts or tra
   - Publications: copy a `<div class="entry">` block. Venue and links go in its `marginnote`.
   - Side notes: `<span class="sn-ref"></span><span class="sidenote">…</span>` (auto-numbered).
 - `fonts/`: ET Book (MIT licence) and a Noto Nastaliq Urdu subset (SIL OFL), licences alongside.
-  The Nastaliq file holds only the letters of the Urdu name and the two couplets: if you change
+  The Nastaliq file holds only the letters of the Urdu name, the two epigraphs (Turing and Dijkstra) and the watermark words, listed in `fonts/urdu-text.txt`: if you change
   the Urdu text, re-create it with `pyftsubset NotoNastaliqUrdu-Regular.ttf --text-file=urdu.txt --layout-features="*" --flavor=woff2`.
 - `style.css`: layout, light/dark mode, phone layout (margin notes flow inline below 820px).
 - `files/imbesat-rizvi-cv.pdf`: the CV (linked from the nav and contact line). Replace it with a newer PDF of the same name to update.
