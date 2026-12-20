@@ -9,6 +9,7 @@ Plain HTML + CSS. No build step, no framework, no external fonts, scripts or tra
 - `fonts/`: ET Book (MIT licence) and a Noto Nastaliq Urdu subset (SIL OFL), licences alongside.
   The Nastaliq file holds only the letters of the Urdu name, the two epigraphs (Turing and Dijkstra) and the watermark words, listed in `fonts/urdu-text.txt`: if you change
   the Urdu text, re-create it with `pyftsubset NotoNastaliqUrdu-Regular.ttf --text-file=urdu.txt --layout-features="*" --flavor=woff2`.
+  A Noto Serif Devanagari subset (SIL OFL) carries the Hindi transliterations in the hashiya; its text is in `fonts/hindi-text.txt`, rebuilt the same way.
 - `style.css`: layout, light/dark mode, phone layout (margin notes flow inline below 820px).
 - `files/imbesat-rizvi-cv.pdf`: the CV (linked from the nav and contact line). Replace it with a newer PDF of the same name to update.
 - `images/rizvi-pic.jpeg`: the portrait.

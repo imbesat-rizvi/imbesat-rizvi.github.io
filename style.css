@@ -26,6 +26,13 @@
   font-display: swap;
 }
 
+/* Noto Serif Devanagari subset (SIL OFL): Hindi transliteration in the hashiya */
+@font-face {
+  font-family: "Devanagari";
+  src: url("fonts/noto-serif-devanagari-subset.woff2") format("woff2");
+  font-display: swap;
+}
+
 :root {
   --bg: #fbf7ee;              /* ivory paper */
   --text: #1b1a17;            /* ink */
@@ -420,6 +427,7 @@ section > h2:not(:first-child) { margin-top: 2.8rem; }
 }
 .epigraph figcaption em { font-variant-caps: normal; letter-spacing: 0; }
 .epigraph .marginnote.top { top: 0; font-size: 1.12rem; line-height: 1.7rem; }
+.epigraph .marginnote.deva { font-family: "Devanagari", "Noto Serif Devanagari", serif; font-style: normal; font-size: 0.98rem; }
 @media (min-width: 821px) {
   .epigraph .urdu, .epigraph .translation, .epigraph .marginnote.top { white-space: nowrap; }
 }
